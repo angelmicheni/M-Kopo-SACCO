@@ -1,0 +1,8 @@
+type,accountNumber,memberName,balance,rateOrLimit,interestRate
+SAVINGS,8,8,8.0,8.0,0.0
+SAVINGS,SAV-999,dorine,1000.0,10.0,0.0
+SAVINGS,SAV-005,ritah,100.0,1.0,0.0
+SAVINGS,SAV-008,Humphrey,700.0,7.0,0.0
+SAVINGS,SAV-010,milly,600.0,3.0,0.0
+SAVINGS,SAV-001,ANGEL MUKAMI,2210.0,10.0,0.0
+LOAN,SAV-002,JOHN,1500.0,2000.0,4.0
